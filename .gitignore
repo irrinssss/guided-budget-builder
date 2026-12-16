@@ -1,0 +1,20 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Local runtime state & generated backups
+guided_budget.db
+*.xlsx
+guided_budget_backup_*.json
+
+# Environment & OS files
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
